@@ -1,7 +1,7 @@
-# Башня в космос — тестовая версия
+# Башня в космос — тестовая версия 0.2
 
-- **[Скачать для Windows](https://github.com/AndreyMorozov67/tower-to-space-download/releases/latest/download/TowerToSpace-Windows-0.1.zip)** (78 МБ)
-- **[Скачать для Mac](https://github.com/AndreyMorozov67/tower-to-space-download/releases/latest/download/TowerToSpace-macOS-0.1.zip)** (89 МБ) — на Mac игру ещё не проверяли, возможны ошибки
+- **[Скачать для Windows](https://github.com/AndreyMorozov67/tower-to-space-download/releases/latest/download/TowerToSpace-Windows-0.2.zip)** (78 МБ)
+- **[Скачать для Mac](https://github.com/AndreyMorozov67/tower-to-space-download/releases/latest/download/TowerToSpace-macOS-0.2.zip)** (91 МБ) — на Mac игру ещё не проверяли, возможны ошибки
 
 Unity скачивать не нужно. Чтобы играть вместе, сначала запусти Steam.
 
